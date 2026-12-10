@@ -29,9 +29,12 @@
   <h1 id="line5" class="textblue"> Processing. </h1>  
   <h1 id="line6" class="textblue"> Processing. </h1> 
   <h3 id="line7"> Processing... </h1>
-  <button onclick="javascript:localStorage.clear();sessionStorage.clear();alert('Save data cleared!');">Clear save</button>
+  <button id="delbutton" onclick="javascript:localStorage.clear();sessionStorage.clear();alert('Save data cleared!');">Clear save</button>
   <hr>
   <script>
+   if (localStorage.getItem("naughtylist")==1){
+    document.getElementById("delbutton").hidden=true
+   }
   catboxspeed="Processing"
   dcatboxspeed="Ok"
   fetch("https://files.catbox.moe/bu8lfl.mp3",{signal:AbortSignal.timeout(5000)}).catch(error=>{dcatboxspeed="Slow"})
