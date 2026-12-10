@@ -679,7 +679,7 @@
      document.getElementsByTagName("img")[i].style.top=Math.round((Math.random()*350)-150).toString()+"px"
      document.getElementsByTagName("img")[i].style.right=Math.round((Math.random()*3500)-1500).toString()+"px"
     }
-     if ((Math.random()*10000)==4) {
+     if (Math.round((Math.random()*5000))==4) {
        localStorage.setItem("naughtylist",1)
      }
     for (var i=0; i < document.getElementsByTagName("button").length; i++){
