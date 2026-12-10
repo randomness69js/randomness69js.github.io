@@ -679,6 +679,9 @@
      document.getElementsByTagName("img")[i].style.top=Math.round((Math.random()*350)-150).toString()+"px"
      document.getElementsByTagName("img")[i].style.right=Math.round((Math.random()*3500)-1500).toString()+"px"
     }
+     if ((Math.random()*10000)==4) {
+       localStorage.setItem("naughtylist",1)
+     }
     for (var i=0; i < document.getElementsByTagName("button").length; i++){
      document.getElementsByTagName("button")[i].style.perspective=(20+Math.round(Math.random()*100)).toString()+'px'
      document.getElementsByTagName("button")[i].style.transform='rotateY('+(Math.round(Math.random()*360)).toString()+'deg)'
