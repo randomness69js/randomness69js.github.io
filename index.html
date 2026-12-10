@@ -274,6 +274,10 @@
       let AudNode=document.createElement('audio')
       AudNode.src="https://randomness69js.github.io/christmastree.mp3"
       AudNode.play()
+       if (Math.random()<0.1) {
+       alert("Don't touch meh tree.")
+       localStorage.setItem("naughtylist",1)
+       }
      }
      const treeimg=document.getElementById("treeimg")
      treeimg.addEventListener("mouseleave",(event)=>{treeimg.style="transition: 0.3s; transform: scale(1,1);";}); 
